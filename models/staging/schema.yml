@@ -1,0 +1,7 @@
+version: 2
+models:
+  - name: stg_transactions
+    columns:
+      - name: amount
+        data_tests:
+          - positive_value

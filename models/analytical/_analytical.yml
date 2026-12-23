@@ -1,0 +1,20 @@
+version: 2
+models:
+  - name: customer_360
+    description: Customer profile and behaviour features.
+    columns:
+      - name: customer_id
+        data_tests: [unique, not_null]
+  - name: reconciliation_exceptions
+    description: Records that need investigation.
+    columns:
+      - name: exception_type
+        data_tests: [not_null]
+ 
+exposures:
+  - name: retail_banking_dashboard
+    type: dashboard
+    owner: {name: Data team}
+    depends_on:
+      - ref('customer_360')
+      - ref('reconciliation_exceptions')
