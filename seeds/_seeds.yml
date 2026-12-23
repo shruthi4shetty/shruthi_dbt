@@ -1,0 +1,7 @@
+version: 2
+seeds:
+  - name: channels
+    description: Channel grouping.
+    columns:
+      - name: channel
+        data_tests: [unique, not_null]

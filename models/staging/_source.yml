@@ -1,0 +1,28 @@
+version: 2
+sources:
+  - name: core_banking
+    database: meridian_raw
+    tables: 
+     - name: account 
+     - name: account_holder
+     - name: customer
+     - name: transactions
+     - name: transactions_quarantine
+
+  - name: cards
+    database: meridian_raw
+    tables: 
+     - name: card_authorisation 
+     - name: card_settlement
+
+  - name: ledger
+    database: meridian_raw
+    tables: 
+     - name: gl_journal_line
+
+  - name: reference
+    database: meridian_raw
+    tables: 
+     - name: branch 
+     - name: fx_rate 
+     - name: product 

@@ -1,0 +1,9 @@
+channel,channel_group,is_digital,is_card_activity
+UPI,Payments,true,false
+NEFT,Payments,true,false
+IMPS,Payments,true,false
+NETBANKING,Online banking,true,false
+ECOM,Card,true,true
+POS,Card,false,true
+ATM,Cash,false,false
+BRANCH,Branch,false,false
